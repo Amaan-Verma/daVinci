@@ -1254,7 +1254,8 @@ settles in about 0.4 s; the token is the pace people perceive.
   underline; `terminal.cursor.force-style` keeps that shape even when a
   program asks for another one, drawing only, so the request is still parsed
   and a mirror never replies. `terminal.cursor.color = "accent"` uses the
-  accent instead. A hollow block when the pane isn't focused or the window
+  theme's cursor colour instead, which matches the system accent only in the
+  default theme. A hollow block when the pane isn't focused or the window
   isn't key, and an unfocused cursor never blinks. Blink is
   `terminal.cursor.blink`: off, slow, normal (default) or fast, with the old
   true/false spelling still read as normal/off. A program's blink or steady

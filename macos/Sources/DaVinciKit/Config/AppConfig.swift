@@ -20,7 +20,8 @@ public enum AppearanceMode: String, CaseIterable, Sendable {
 }
 
 /// How the terminal cursor is filled. `text` uses the terminal foreground;
-/// `accent` uses the system accent colour.
+/// `accent` uses the theme's cursor colour, which matches the system accent
+/// only in the default theme.
 public enum CursorColorMode: String, Sendable {
     case text
     case accent
